@@ -107,3 +107,7 @@ new owner menu/hours/catering information. Detailed test scope is in
 [validation](../docs/VALIDATION.md); design and functionality context are in
 [template blueprint](template-blueprint.md), [design brief](design-brief.md),
 [features](features.md) and [API](../docs/API.md).
+
+## December 22, 2026 hosting
+
+The Roost preview is https://johnnydee-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
